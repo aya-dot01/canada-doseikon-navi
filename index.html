@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>カナダ同性婚ナビ（BC州）第一版</title>
+<style>
+/* Japanese minimalism x warm editorial. System fonts only (no external font loading). */
+:root{color-scheme:light dark;
+--bg:#FAF8F4;--alt:#E9E0D4;--brand:#718575;--btn:#536B59;--btnh:#465E4C;--fg:#3F403C;--mut:#66635B;--deco:#A18E7B;
+--rule:#DDD3C5;--box:#F3EEE5;--boxb:#E2D8C9;--warn:#F3E8D7;--warnb:#94622A;--warnbd:#DCC8A5;--link:#4A6350;
+--inp:#FFFDF9;--inpb:#D3C7B7;--focus:#3F403C;--tbc:#8A4A1F;
+--serif:Georgia,"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho","YuMincho","BIZ UDPMincho","MS PMincho",serif;
+--sans:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","YuGothic","BIZ UDPGothic",Meiryo,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#1D1C19;--alt:#2F2C26;--brand:#9DB5A1;--btn:#55705B;--btnh:#628069;--fg:#E7E2D9;--mut:#B1AB9F;--deco:#8F7F6D;
+--rule:#3B3730;--box:#262420;--boxb:#3A362F;--warn:#352E22;--warnb:#D8A85F;--warnbd:#54472F;--link:#A9C4AD;
+--inp:#2A2824;--inpb:#4A453C;--focus:#E7E2D9;--tbc:#E3AD80}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.9 var(--sans);-webkit-text-size-adjust:100%}
+main{max-width:760px;margin:0 auto;padding:36px 22px 90px}
+h1{font:600 2rem/1.4 var(--serif);letter-spacing:.08em;margin:.5em 0 .1em}
+.tag{font:500 1.1rem/1.7 var(--serif);letter-spacing:.14em;color:var(--link);margin:0 0 1.2em}
+h2{font:600 1.35rem/1.5 var(--serif);letter-spacing:.05em;margin:3.2em 0 1em;padding-bottom:.45em;border-bottom:1px solid var(--rule)}
+h3{font:700 1rem/1.7 var(--sans);letter-spacing:.03em;color:var(--link);margin:1.8em 0 .4em}
+p{margin:.9em 0}
+ul,ol{padding-left:1.4em}li{margin:.3em 0}
+a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--deco)}
+a:hover{text-decoration-color:currentColor}
+small,.mut{color:var(--mut)}small{font-size:.86rem;line-height:1.8}.mut{font-size:.92rem}
+.flow{font:600 1.05rem/1.9 var(--serif);letter-spacing:.06em;text-align:center;margin:1em 0;padding:.4em .4em .9em;border-bottom:1px solid var(--rule)}
+.box{background:var(--box);border:1px solid var(--boxb);border-radius:6px;padding:16px 20px;margin:20px 0}
+.box>:first-child{margin-top:0}.box>:last-child{margin-bottom:0}
+.ca{border-left:3px solid var(--brand)}
+.jp{background:var(--warn);border-left:3px solid var(--warnb)}
+.warn{background:var(--warn);border:1px solid var(--warnbd);border-left:4px solid var(--warnb);border-radius:4px;padding:14px 18px;margin:20px 0}
+label{display:block;margin:12px 0 4px;font-weight:700;font-size:.92rem;letter-spacing:.02em}
+select,input[type=date],input[type=number]{font:inherit;color:var(--fg);background:var(--inp);border:1px solid var(--inpb);border-radius:6px;padding:8px 11px;min-height:44px;box-sizing:border-box;max-width:100%}
+input[type=checkbox]{accent-color:var(--btn);width:1.05em;height:1.05em;vertical-align:-.12em;margin:0 .35em 0 0}
+button{font:inherit;font-weight:600;letter-spacing:.04em;background:var(--btn);color:#fff;border:1px solid var(--btn);border-radius:6px;padding:8px 24px;min-height:44px;cursor:pointer;margin:14px 10px 0 0}
+button:hover{background:var(--btnh);border-color:var(--btnh)}
+button.sub{background:transparent;color:var(--fg);border:1px solid var(--deco)}button.sub:hover{background:var(--alt);border-color:var(--deco)}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.row{display:flex;gap:16px;flex-wrap:wrap}.row>div{flex:1;min-width:200px}
+ul.chk{list-style:none;padding:0;margin:.4em 0}ul.chk li{margin:0;padding:.55em 0;border-bottom:1px solid var(--rule)}ul.chk li:last-child{border-bottom:0}
+ul.chk label{display:inline;margin:0;font-size:1rem;letter-spacing:0}
+table{border-collapse:collapse;width:100%;font-size:.95rem;margin:1em 0}
+th,td{padding:.7em .8em;text-align:left;vertical-align:top;border:0;border-bottom:1px solid var(--rule)}
+th{background:var(--alt);font-size:.88rem;letter-spacing:.04em}
+.tg{display:inline-block;font:500 .72rem/1.7 var(--sans);letter-spacing:.04em;padding:0 8px;margin-right:6px;border:1px solid var(--deco);border-radius:3px;white-space:nowrap;color:var(--fg);vertical-align:.08em}
+.tg.r{border-color:var(--btn);color:var(--link)}.tg.s{border-color:var(--warnb)}.tg.c{border-style:dashed;color:var(--mut)}
+.tbc{font:700 .78rem var(--sans);color:var(--tbc);border:1px dashed var(--tbc);border-radius:3px;padding:0 6px;margin-right:6px}
+pre.tpl{white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere;font:14px/1.75 ui-monospace,Menlo,Consolas,"Noto Sans Mono CJK JP",monospace;background:var(--inp);border:1px solid var(--inpb);border-radius:6px;padding:14px 16px;user-select:all}
+@media (max-width:600px){body{font-size:15.5px}main{padding:24px 16px 72px}h1{font-size:1.65rem}h2{font-size:1.2rem;margin-top:2.6em}
+.box{padding:14px 16px}.row>div{min-width:100%}.row select,.row input[type=date]{width:100%}button{width:100%;margin-right:0}
+th,td{padding:.6em .5em;font-size:.88rem}.flow{font-size:.98rem}}
+@media print{button,form{display:none}body{font-size:12px}
+:root{--bg:#fff;--fg:#000;--mut:#333;--rule:#bbb;--box:#fff;--boxb:#999;--warn:#fff;--warnbd:#999;--warnb:#000;--link:#000;--inp:#fff;--inpb:#999;--alt:#eee;--tbc:#000;--deco:#666;--brand:#555;--btn:#000}
+main{max-width:none;padding:0}body{line-height:1.7}.box,.warn,table,pre.tpl,ul.chk li{break-inside:avoid}h2,h3{break-after:avoid}th{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<main>
+<h1>カナダ同性婚ナビ</h1>
+<p class="tag">ふたりの選択を、もっと身近に。</p>
+<p>日本から BC州での結婚を考えるとき、制度の違いや英語でのやり取りが負担になりがちです。このガイドは、カナダでの手続きと日本での法的な扱いを分けて、公式情報をもとに順を追って整理したものです。何から確認し、どう進めるかは、ふたりのペースで決めてください。</p>
+<p class="mut">日本在住の日本国籍の成人2名が、カナダ BC州で結婚する手続きの案内（第一版）<br>
+<b>情報確認日：2026年12月5日</b>　各項目の出典（公式ページ）は本文中のリンクです。制度・料金は変わるため、出発前に必ず公式ページを再確認してください。</p>
+<div class="warn"><b>このガイドの読み方：</b>「<b>カナダで法的に有効な結婚</b>」と「<b>日本で法的に認められるか</b>」は別の問題です。第1〜5章はカナダ（BC州）の手続き、第6章が日本の扱いです。本ガイドは法的助言ではありません。個別の判断は専門家にご相談ください。</div>
+
+<h2>0. あなたたちの条件を入力</h2>
+<p class="flow">結婚許可証の取得 → 結婚式 → 婚姻の登録 → 結婚証明書の受け取り</p>
+<div class="box"><b>使い方は3ステップ</b>
+<ol style="margin:.4em 0">
+<li><b>STEP 1：条件を入力する</b>（婚姻歴・結婚予定日・到着日・滞在日数）</li>
+<li><b>STEP 2：必要な手続きを確認する</b>（下に表示されるチェックリスト）</li>
+<li><b>STEP 3：詳しい案内を読む</b>（第1章以降の詳しい解説）</li>
+</ol>
+<p style="margin:.2em 0">条件を入力して「チェックリストを作る」を押すと、あなたたち専用の結婚準備チェックリストと日程の目安が作成されます。</p></div>
+<p style="margin:.8em 0 .2em">日程がまだ決まっていなくても大丈夫です。仮の日程を入力して、必要な準備を確認できます。</p>
+<form id="f" onsubmit="return false">
+<div class="row">
+<div><label for="m1">1人目の婚姻歴</label><select id="m1"><option value="0">なし</option><option value="d">離婚歴あり</option><option value="w">死別歴あり</option></select></div>
+<div><label for="m2">2人目の婚姻歴</label><select id="m2"><option value="0">なし</option><option value="d">離婚歴あり</option><option value="w">死別歴あり</option></select></div>
+</div>
+<div class="row">
+<div><label for="wd">結婚予定日</label><input type="date" id="wd"></div>
+<div><label for="ad">カナダ到着予定日</label><input type="date" id="ad"></div>
+<div><label for="st">滞在日数</label><input type="number" id="st" min="1" max="365" value="7" style="width:6em"> 日</div>
+</div>
+<button id="go">チェックリストを作る</button><button class="sub" onclick="window.print()">印刷する</button>
+<p><small>前提：日本国籍・日本在住の成人2名。入力内容はこのページ内だけで処理され、送信・保存されません。</small></p>
+</form>
+<p><a href="#intro">日程が未定の方は、まず基本の手続きを読む</a></p>
+<div id="out"></div>
+
+<h2 id="intro">はじめに：3つの用語の違い</h2>
+<p>BC州では、日本のように婚姻届を出して成立する流れとは違い、<b>許可証を買う → 式を挙げる → 登録される → 証明書が届く</b>という順番で進みます。似た名前の用語が出てきますが、役割はそれぞれ別です。</p>
+<table>
+<tr><th>用語</th><th>日本語では</th><th>何のためのもの？</th></tr>
+<tr><td>Marriage Licence</td><td>結婚許可証</td><td>式の<b>前</b>に買う「結婚してよい」という許可。式の3か月前以内に購入（CAD 100）。どちらか1人が対面で申請します。</td></tr>
+<tr><td>Marriage Commissioner</td><td>証婚人（登録された司式者）</td><td>非宗教の式を執り行い、婚姻の登録まで担当する人。宗教者が式を行うこともできます。</td></tr>
+<tr><td>Marriage Certificate</td><td>結婚証明書</td><td>式の<b>後</b>、婚姻が登録されると発行される政府発行の正式な証明書。最初の1通は許可証の料金に含まれ、約3週間後に郵送されます。</td></tr>
+</table>
+
+<h2>1. 出発前に確認すること・書類</h2>
+<div class="box"><b>予約の前に確認したい順番</b>（このガイドの提案であり、法的な要件ではありません）<br>
+航空券や宿泊を予約する前に、①発行所への確認（日本のパスポートが使えるか、必要書類）②証婚人の空き状況 ③証人2名の確保 ④日本での法的な扱い（第6章）の4点を確認しておくと、後からの変更や無駄な費用を減らしやすくなります。<br>
+<small>各項目には目印を付けています。<span class="tg r">公式要件</span>＝公式ページに条件として書かれていること　<span class="tg s">おすすめ</span>＝このガイドの提案（義務ではありません）　<span class="tg c">要確認</span>＝公式に明記が見つからない、または提出先で変わる可能性があること</small></div>
+<div class="box ca">
+<ul>
+<li><b>パスポート</b>：滞在期間中ずっと有効なもの。結婚許可証の申請時にも使います。</li>
+<li><b>eTA（Electronic Travel Authorization）</b>：日本国籍で航空機でカナダへ入国する場合に必要です。料金は CAD 7（2026年6月時点の情報）。<a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta.html" target="_blank" rel="noopener">IRCC公式</a>／<a href="https://www.mofa.go.jp/mofaj/na/na1/page24_000587.html" target="_blank" rel="noopener">外務省</a>。申請は必ず公式サイトで（代行サイトは追加料金がかかります）。</li>
+<li><b>居住要件・国籍要件はありません</b>：BC州では居住者でなくても結婚できます。</li>
+<li><b>年齢</b>：19歳以上であれば保護者の同意なしで結婚できます。</li>
+<li><b>婚姻要件具備証明書（独身証明書）</b>：BC政府の案内では必須書類として挙げられていません。ただし発行所から求められる可能性に備え、<b>出発前に発行所へ必要かどうか確認</b>してください。必要な場合は法務局・地方法務局で、本人が窓口で申請します（戸籍謄本が必要）。<a href="https://houmukyoku.moj.go.jp/chiba/table/QandA/all/youkenngubi.html" target="_blank" rel="noopener">法務局Q&amp;A（千葉地方法務局）</a><br>
+<small>同性カップルでも発行されるか（相手の性別の扱い）は、私が公式ページで直接確認できていない点です。申請前に法務局で必ず確認してください。</small></li>
+<li><b>離婚歴・死別歴がある場合</b>：離婚・死別を示す書類（離婚の記載がある戸籍謄本、離婚届記載事項証明書など）を求められることがあります。英訳の要否も含め、発行所に事前確認を。BC州の案内では、離婚直後の場合、離婚の効力が生じるまで結婚許可証は買えません。</li>
+</ul>
+<p><b>発行所へ事前に聞くこと（メール・電話）</b>：①日本のパスポートを primary ID として受け付けるか ②他に必要な書類はあるか ③営業時間・予約の要否 ④結婚証明書を日本の住所へ送れるか。</p>
+<h3 id="tpl">発行所への英文問い合わせ例</h3>
+<p><small>［　］の部分を書き換えて、メールや窓口で使えます。発行所ごとに運用が違うことがあるため、確認のための質問例です（公式の書式ではありません）。</small></p>
+<pre class="tpl">Subject: Marriage licence enquiry (visitors from Japan)
+
+Hello,
+
+My partner and I are both Japanese citizens living in Japan. We are planning to get married in British Columbia on [wedding date]. We will arrive on [arrival date] and stay until [departure date]. Before we book our trip, we would like to confirm a few things.
+
+1. Is a valid Japanese passport accepted as primary identification for both of us? If not, which documents do you require?
+2. Do you require any additional documents? [If either of us was previously married: we have a record of divorce / death of spouse. Do you need it, and does it need an English translation?]
+3. Do we need an appointment to buy the licence? Only one of us will attend in person, if that is acceptable. What are your opening hours?
+4. After the wedding is registered, can the first marriage certificate be mailed to an address in Japan? If not, what do you recommend?
+
+Thank you very much for your help.
+
+Best regards,
+[Your name]
+[Email address]</pre>
+</div>
+
+<h2>2. Marriage Licence（結婚許可証）の申請</h2>
+<div class="box ca">
+<ul>
+<li><b>購入時期</b>：結婚式の<b>3か月前以内</b>に購入。待機期間はなく、買ったその日から結婚できます。3か月を過ぎると失効し、買い直しが必要です。</li>
+<li><b>購入者</b>：カップルの<b>どちらか1人</b>が<b>対面</b>で申請。<b>2人分</b>の身分証（primary identification）を提示します。パスポートや運転免許証は発行所の判断で受け付けられる場合があります。</li>
+<li><b>費用</b>：CAD 100（返金不可）。最初の Marriage Certificate 1通分を含みます。</li>
+<li><b>購入場所</b>：Marriage Licence Issuer（Service BC、公証人、保険代理店など）。<a href="https://www.health.gov.bc.ca/cgi-bin/vs/marriage_offices.cgi" target="_blank" rel="noopener">発行所検索</a></li>
+<li>紛失したら、購入した場所で再発行を依頼できます。</li>
+</ul>
+<p><small>出典：<a href="https://www2.gov.bc.ca/gov/content/life-events/marriage/marriage-licences" target="_blank" rel="noopener">BC州政府「Marriage licences」</a>（2026年5月7日更新）</small></p>
+</div>
+
+<h2>3. 証婚人（officiant）と証人（witness）</h2>
+<div class="box ca">
+<ul>
+<li><b>証婚人</b>：BC州の Vital Statistics Agency に登録された <b>Marriage Commissioner</b>（非宗教の式）または宗教者が行います。<a href="http://connect.health.gov.bc.ca/marriage-commissioners" target="_blank" rel="noopener">Marriage Commissioner検索</a></li>
+<li><b>費用の目安</b>（Marriage Commissioner）：基本の式（準備・打ち合わせ・移動・式を含む1時間）CAD 75＋GST 3.75＝CAD 78.75。超過は1時間 CAD 25、走行距離は1kmあたり CAD 0.63、駐車場・フェリー代は実費。式の前に支払いと領収書の受け渡しがあります。</li>
+<li>Marriage Commissioner は<b>ウェディングプランニングや相談サービスは行えません</b>。</li>
+<li><b>証人</b>：<b>2名、19歳を超える方</b>が必要です。手配方法（自分たちで連れてくるか）は、予約時に Commissioner か発行所へ確認してください。</li>
+<li><b>式文</b>：公式サンプル <a href="https://www2.gov.bc.ca/assets/gov/birth-adoption-death-marriage-and-divorce/marriages/vsa718.pdf" target="_blank" rel="noopener">The Marriage Ceremony（VSA 718）</a>。太字の部分は必ず含める必要があります。</li>
+</ul>
+<p><small>出典：<a href="https://www2.gov.bc.ca/gov/content/life-events/marriage/marriage-commissioners" target="_blank" rel="noopener">BC州政府「Marriage Commissioners」</a>（2026年4月24日更新）</small></p>
+</div>
+
+<h2>4. 結婚式当日の流れ</h2>
+<div class="box ca">
+<ol>
+<li>Marriage Licence を持参し、証婚人に渡す。</li>
+<li>証婚人・証人2名の前で式を行う（2人がその場にいて、結婚の意思を示す）。</li>
+<li>式のあと、<b>カップル・証人2名・証婚人</b>が Marriage Licence と Registration of Marriage に署名する。</li>
+<li>登録は証婚人が行います。登録後に初めて公式の証明書が発行されます。</li>
+</ol>
+<p><small>証婚人が渡す記念の書類は、政府発行の Marriage Certificate ではありません。</small></p>
+</div>
+
+<h2>5. Marriage Certificate（結婚証明書）の取得</h2>
+<div class="box ca">
+<ul>
+<li><b>最初の1通</b>は Marriage Licence の料金に含まれ、登録後、<b>購入時に伝えた住所へ郵送</b>されます（目安：式の約3週間後）。注文は不要です。</li>
+<li>これが結婚を証明する<b>正式な書類</b>です。</li>
+<li><b>追加分・紛失時</b>：どちらかが <a href="https://ecos.vs.gov.bc.ca/" target="_blank" rel="noopener">オンライン注文</a>、郵送（VSA 430M）、Service BC窓口で申請。料金は郵送 CAD 27／通、クーリエ CAD 60／通。</li>
+<li>日本の役所などで使う場合、外国語の証書には<b>日本語訳</b>が求められるのが一般的です（提出先で確認）。</li>
+</ul>
+<p><small>出典：<a href="https://www2.gov.bc.ca/gov/content/life-events/marriage/marriage-certificates" target="_blank" rel="noopener">BC州政府「Marriage certificates」</a>（2026年5月7日更新）／問い合わせ：Vital Statistics Agency 1-888-876-1633（BC州内無料）・250-952-2681</small></p>
+</div>
+
+<h2 id="jp">6. 日本での法的承認と限界</h2>
+<div class="box jp">
+<h3>① カナダ（BC州）では</h3>
+<p>BC州で正式な手続きを経て成立した同性婚は、カナダの法律上有効な結婚です。</p>
+<h3>② 日本では（2026年12月5日時点）</h3>
+<ul>
+<li>民法・戸籍法は同性婚を想定しておらず、<b>同性同士の結婚を日本の法律上の婚姻として認める制度はありません</b>。外国で結婚しても、日本の戸籍に婚姻が記載される取扱いにはなっていません。</li>
+<li><b>最高裁判所：</b>同性婚を認めない規定をめぐる6件の訴訟について、2026年3月25日に大法廷で審理することが決まりました。高裁判決は違憲5件・合憲1件です。<b>弁論期日・判決日は、私が確認できた2026年11月7日時点の情報では未定</b>です。<a href="https://www.marriageforall.jp/active/event/" target="_blank" rel="noopener">結婚の自由をすべての人に</a>／<a href="https://www.jiji.com/jc/article?k=2026032500878&amp;g=soc" target="_blank" rel="noopener">時事通信</a></li>
+<li><b>最新の動き：</b>2026年12月1日付で、神戸家裁尼崎支部が、フランスで結婚した日本人と仏人の女性カップルについて「日本でも婚姻は有効」と判断し、市長に婚姻証書の受理を命じたと報じられました（海外の同性婚を日本の戸籍法上有効と認めた初の司法判断とされます）。ただしこれは<b>1件の審判</b>であり、日本人同士の場合を含め、他のケースに自動的に当てはまるとは限りません。今後の対応（不服申立てなど）も確認できていません。<a href="https://www.nippon.com/ja/articles/-/58413" target="_blank" rel="noopener">nippon.com（時事通信）</a></li>
+<li>したがって、カナダでの結婚が、<b>日本で配偶者としての扱い（戸籍、相続、税制、在留資格など）を自動的に受けられるとは限りません</b>。必要な備えは専門家（弁護士・司法書士など）にご相談ください。</li>
+<li>自治体の「パートナーシップ制度」は、結婚とは別の制度で、法律上の婚姻の効力はありません。内容は自治体ごとに異なります。</li>
+</ul>
+</div>
+
+<h2>確認日・出典まとめ</h2>
+<table>
+<tr><th>項目</th><th>確認日</th><th>出典</th></tr>
+<tr><td>BC州の結婚手続き・料金</td><td>2026/12/5</td><td>BC州政府（上記各ページ）</td></tr>
+<tr><td>eTA</td><td>2026/12/5</td><td>IRCC・外務省（料金は二次情報のため公式で再確認）</td></tr>
+<tr><td>日本の司法・行政の状況</td><td>2026/12/5</td><td>報道（時事通信ほか）。変動が大きい分野です</td></tr>
+</table>
+<p><small>第一版では、結婚式の手配・旅行予約・移民手続きは扱っていません。誤りや変更を見つけた場合は、公式ページを優先してください。</small></p>
+
+<h2>このガイドについて</h2>
+<div class="box">
+<p>製作者は、カナダで生活しています。以前は旅行関連の手配業務に携わり、中国語・日本語・英語でのやり取りができ、日本語を教えた経験もあります。カナダでの行政手続きや起業の手続きを自分で進めてきた経験から、複雑な手続きを具体的なステップに分け、先にリスクを確認してから時間とお金を使う、という考え方でこのガイドを整理しています。</p>
+<p>このガイドは公式情報の整理と言葉の橋渡しを目的としたもので、法律や移民の専門家による助言ではありません。結婚手続きの代行や個別の法律相談も行っていません。最終的な判断は、ふたりで、必要に応じて専門家に相談しながら行ってください。</p>
+<!-- 以下は製作者本人の確認が済むまで残す一文です。確認後に「待本人確認」の表示を削除してください。 -->
+<p><span class="tbc">【待本人確認】</span>私は、国をまたぐ手続きでは、情報や言葉の壁が負担になりやすいと考えています。ふたりが自分たちで内容を理解し、納得して決められるよう、このガイドをまとめました。</p>
+</div>
+</main>
+
+<script>
+var $=function(i){return document.getElementById(i)};
+function fmt(d){return d.getFullYear()+"年"+(d.getMonth()+1)+"月"+d.getDate()+"日"}
+function pd(s){var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||"");if(!m)return null;var y=+m[1],mo=+m[2]-1,d=+m[3],t=new Date(y,mo,d);return(t.getFullYear()===y&&t.getMonth()===mo&&t.getDate()===d&&y>=2000&&y<=2100)?t:null}
+function back3(W){var t=new Date(W.getFullYear(),W.getMonth()-3,1),last=new Date(t.getFullYear(),t.getMonth()+1,0).getDate();
+  return W.getDate()>last?{d:new Date(t.getFullYear(),t.getMonth()+1,1),adj:true}:{d:new Date(t.getFullYear(),t.getMonth(),W.getDate()),adj:false}}
+function lk(u,t){return ' <a href="'+u+'" target="_blank" rel="noopener">'+t+'</a>'}
+var U={eta:"https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta.html",
+lic:"https://www2.gov.bc.ca/gov/content/life-events/marriage/marriage-licences",
+iss:"https://www.health.gov.bc.ca/cgi-bin/vs/marriage_offices.cgi",
+com:"http://connect.health.gov.bc.ca/marriage-commissioners",
+fee:"https://www2.gov.bc.ca/gov/content/life-events/marriage/marriage-commissioners",
+cert:"https://www2.gov.bc.ca/gov/content/life-events/marriage/marriage-certificates",
+ord:"https://ecos.vs.gov.bc.ca/",
+moj:"https://houmukyoku.moj.go.jp/chiba/table/QandA/all/youkenngubi.html"}
+function li(t,l){return '<li><label style="font-weight:normal;margin:0"><input type="checkbox"> '+t+'</label>'+(l||'')+'</li>'}
+$("go").onclick=function(){
+  var w=$("wd").value,a=$("ad").value,stRaw=$("st").value.trim(),errs=[];
+  var W=pd(w),A=pd(a),st=/^\d+$/.test(stRaw)?+stRaw:NaN;
+  if(!W)errs.push("結婚予定日が未入力、または正しい日付ではありません。");
+  if(!A)errs.push("カナダ到着予定日が未入力、または正しい日付ではありません。");
+  if(!(st>=1&&st<=365))errs.push("滞在日数は1〜365の整数で入力してください。");
+  var D=null;
+  if(A&&st>=1&&st<=365)D=new Date(A.getFullYear(),A.getMonth(),A.getDate()+st-1);
+  if(W&&A&&W<A)errs.push("結婚予定日が到着予定日より前になっています。結婚予定日は到着日以降にしてください。");
+  if(W&&D&&W>D)errs.push("結婚予定日（"+fmt(W)+"）が滞在期間（"+fmt(A)+"〜"+fmt(D)+"）の外です。滞在日数か日付を見直してください。");
+  if(errs.length){$("out").innerHTML='<div class="warn" role="alert" style="border-left-color:#c0392b"><b>入力内容を確認してください。チェックリストは作成されていません。</b><br>'+errs.join("<br>")+'</div>';return}
+  var h='<h2>あなたたち用のチェックリスト</h2>',notes=[];
+  var b3=back3(W),E=b3.d,B=A>E?A:E;
+  if(st>180)notes.push("滞在が180日を超える予定です。入国時の許可期間は公式情報で確認してください（結婚できないという意味ではありません）。");
+  h+='<div class="box ca"><b>まずはここから始めましょう</b><br>航空券や宿泊を予約する前に、次の2つを先に確認しておくことをおすすめします（このガイドの提案で、法的な義務ではありません）。<ol style="margin:.4em 0"><li>日本での法的な扱いと限界を理解する → <a href="#jp">第6章</a></li><li>結婚許可証（Marriage Licence）の発行所に、必要な書類を確認する → <a href="#tpl">英文の問い合わせ例</a>'+lk(U.iss,"発行所を探す")+'</li></ol></div>';
+  h+='<div class="box"><b>日程の目安</b><br>Marriage Licence を買える期間：<b>'+fmt(B)+'〜'+fmt(W)+'</b>（結婚予定日の3か月前から。カナダ到着後に買う想定）<br>結婚予定日：'+fmt(W)+'／滞在：'+fmt(A)+'〜'+fmt(D)+'（到着日を1日目として数えています）<br>結婚証明書の郵送：式の約3週間後'+(b3.adj?'<br><small>結婚予定日が月末のため、3か月前の日付は安全側（翌月1日）で計算しています。正確な購入可能日は発行所に確認してください。</small>':'')+'</div>';
+  if(notes.length)h+='<div class="warn">'+notes.join("<br>")+'</div>';
+  var prev=($("m1").value!=="0"||$("m2").value!=="0");
+  var tg=function(k){return '<span class="tg '+k+'">'+{r:"公式要件",s:"おすすめ",c:"要確認"}[k]+'</span>'};
+  h+='<div class="box"><small>'+tg("r")+'＝公式ページに条件として書かれていること　'+tg("s")+'＝このガイドの提案（法的な義務ではありません）　'+tg("c")+'＝公式に明記が見つからない、または提出先で変わる可能性があり、確認が必要</small></div>';
+  h+='<h3>① 航空券・宿泊を予約する前に（先に確認する順番）</h3><ul class="chk">'+li(tg("s")+"パスポートの有効期限が滞在終了日以降か確認")+li(tg("s")+"発行所に事前確認（日本のパスポートで可か／必要書類／証明書の送付先）",lk(U.iss,"発行所を探す")+' ／ <a href="#tpl">英文の問い合わせ例</a>')+li(tg("c")+"婚姻要件具備証明書が必要か確認（BC州政府の案内には必須書類として載っていません。必要なら法務局へ）",lk(U.moj,"法務局Q&amp;A"))+li(tg("r")+"式は登録された証婚人（Marriage Commissioner）または宗教者が行います。"+tg("s")+"希望日に対応できるか、航空券より先に確認",lk(U.com,"証婚人を探す"))+li(tg("r")+"証人は2名（19歳を超える方）が必要です。"+tg("s")+"誰に頼むか、当日の手配方法を予約時に確認",lk(U.lic,"公式案内"))+li(tg("s")+"日本での法的な扱いと限界を先に読む（カナダで有効でも、日本で自動的に配偶者として扱われるとは限りません）",' <a href="#jp">第6章</a>')+'</ul>';
+  if(prev)h+='<h3>婚姻歴がある場合の追加準備</h3><ul class="chk">'+($("m1").value==="d"||$("m2").value==="d"?li(tg("c")+"離婚を示す書類（戸籍謄本、離婚届記載事項証明書など）を準備（求められることがあります）")+li(tg("r")+"離婚の効力が生じていることを確認（効力が生じるまで許可証は買えません）"):"")+($("m1").value==="w"||$("m2").value==="w"?li(tg("c")+"死別を示す書類（戸籍謄本など）を準備"):"")+li(tg("c")+"書類の英訳が必要か発行所に確認")+'</ul>';
+  h+='<h3>② 予約・手配（上の確認が済んでから）</h3><ul class="chk">'+li(tg("s")+"航空券・宿泊は、上の確認が済み、結婚予定日と滞在期間が決まってから予約")+li(tg("r")+"eTA を公式サイトで申請（日本国籍で航空機で入国する場合・CAD 7）",lk(U.eta,"公式サイト"))+li(tg("r")+"費用の準備：許可証 CAD 100、Commissioner 約 CAD 78.75〜",lk(U.lic,"許可証")+" ／"+lk(U.fee,"Commissioner料金"))+'</ul>';
+  h+='<h3>③ カナダ到着後〜結婚式</h3><ul class="chk">'+li(tg("r")+"Marriage Licence を購入（2人分の ID を持参、1人が対面で申請）",lk(U.iss,"発行所を探す"))+li(tg("s")+"許可証を当日忘れずに持参し、証婚人に渡す")+li(tg("r")+"式のあと、2人・証人2名・証婚人が許可証と登録書類に署名")+'</ul>';
+  h+='<h3>④ 帰国後</h3><ul class="chk">'+li(tg("s")+"結婚証明書（Marriage Certificate）の到着を確認（約3週間後）",lk(U.cert,"公式案内"))+li(tg("s")+"追加の証明書が必要なら注文",lk(U.ord,"追加注文"))+li(tg("c")+"日本語訳の準備（提出先を確認）")+li(tg("s")+"日本での扱いについて、必要に応じて専門家に相談")+'</ul>';
+  $("out").innerHTML=h;
+};
+</script>
+</body>
+</html>
